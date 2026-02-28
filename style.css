@@ -1,0 +1,42 @@
+html {
+    background-color: darkviolet;
+}
+img {
+    width: 440px;
+    height: 500px;
+}
+.c1, .c2 {
+    height: 1010px;
+}
+h1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 100px;
+    color: yellow;
+    margin-bottom: 1px;
+    margin-top: 1px;
+}
+nav {
+    display: flex;
+    background-color: lime;
+    border-radius: 5px;
+    padding-left: 5px;
+    font-family: monospace;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+footer {
+    background-color: deeppink;
+    border-radius: 5px;
+    padding-left: 5px;
+    font-family: monospace;
+    font-size: 15px;
+}
+table img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 4px;
+}
+table img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 12px cyan;
+    cursor: pointer;
+}
